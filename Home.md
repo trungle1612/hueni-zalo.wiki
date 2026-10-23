@@ -61,6 +61,7 @@ Shared patterns (loading, empty, error, permission, Hoàn tác): [[States]].
 - `end_date` is exclusive: the checkout day is free.
 - Late arrivals after midnight count for the previous day until 06:00.
 - Manual bookings cannot overlap; OTA bookings that overlap are shown as conflicts, never rejected.
+- No Giữ chỗ: a booking is confirmed or cancelled (hueni-api #127); whether money came in is *Đã cọc* / *Chưa cọc*. A cancelled booking can be restored (Khôi phục) if its nights are still free.
 - Cancelled and OTA-removed bookings stay as history.
 - A price change applies to new bookings; upcoming bookings keep their quoted price (`bookings.price` / `weekend_price`, hueni-api #120). A room move keeps the quote.
 - Friday and Saturday nights use the room's weekend price (T6–T7); blank = weekday price. Seasons, surcharges and long-stay discounts are not priced by hueni-api yet.

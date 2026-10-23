@@ -16,7 +16,7 @@ Rooms × days grid. 7 days on wide screens, 5 days on phones under 420 px. Arrow
 |---|---|
 | Ruby tint | Đang ở (in house) |
 | Blue | Đã cọc / đã thanh toán, or already checked out |
-| Amber with `!` | Chưa cọc or Giữ chỗ |
+| Amber with `!` | Chưa cọc (direct booking, not checked in, no deposit) |
 | Grey | Trả hôm nay · Bảo trì |
 
 - Tap a bar → peek sheet with guest, dates, status, link to [[Booking-Detail]].
