@@ -14,7 +14,7 @@ One form for new and edit.
 - Guest name, phone (returning guest suggested by phone match), guest count, source.
 - Dates; room chips with the reason a room is unavailable (*có khách*, *bảo trì*). First free room preselected.
 - **Giữ chỗ / Đã xác nhận**.
-- Price per night (owner), deposit (new only).
+- Price per night (owner), deposit (new only). hueni-api: `bookings.price` (blank = room price; a new booking also takes the room's T6–T7 price, no weekend field), `bookings.deposit` (Đã cọc, owner and staff, editable until payments exist).
 - Edit mode counts changes; saving shows a summary; leaving unsaved asks to discard.
 
 ## Rules
