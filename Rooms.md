@@ -1,5 +1,7 @@
 # Rooms · Phòng
 
+<img src="https://raw.githubusercontent.com/wiki/trungle1612/hueni-zalo/images/rooms.png" alt="Rooms screen" width="300">
+
 | | |
 |---|---|
 | Route | `/rooms` (tab **Phòng**) |

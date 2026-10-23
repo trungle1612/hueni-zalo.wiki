@@ -1,5 +1,7 @@
 # Folio · Phiếu tính tiền và hoá đơn
 
+<img src="https://raw.githubusercontent.com/wiki/trungle1612/hueni-zalo/images/folio.png" alt="Folio screen" width="300">
+
 | | |
 |---|---|
 | Route | `/bookings/:id/folio` (from [[Booking-Detail]]) |

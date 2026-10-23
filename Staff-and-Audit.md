@@ -1,5 +1,7 @@
 # Staff and audit log · Nhân viên và nhật ký
 
+<img src="https://raw.githubusercontent.com/wiki/trungle1612/hueni-zalo/images/staff.png" alt="Staff-and-Audit screen" width="300">
+
 | | |
 |---|---|
 | Route | `/staff` |

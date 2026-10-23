@@ -1,5 +1,7 @@
 # Room form · Thêm và sửa phòng
 
+<img src="https://raw.githubusercontent.com/wiki/trungle1612/hueni-zalo/images/room-form.png" alt="Room-Form screen" width="300">
+
 | | |
 |---|---|
 | Routes | `/rooms/new`, `/rooms/:id/edit` |

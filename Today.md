@@ -1,5 +1,7 @@
 # Today · Hôm nay
 
+<img src="https://raw.githubusercontent.com/wiki/trungle1612/hueni-zalo/images/today.png" alt="Today screen" width="300">
+
 | | |
 |---|---|
 | Route | `/` (tab **Hôm nay**) |

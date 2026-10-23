@@ -1,5 +1,7 @@
 # Channels · Kênh bán phòng (OTA)
 
+<img src="https://raw.githubusercontent.com/wiki/trungle1612/hueni-zalo/images/channels.png" alt="Channels screen" width="300">
+
 | | |
 |---|---|
 | Route | `/channels` (from [[More]], [[Rooms]], the OTA band on [[Today]]) |

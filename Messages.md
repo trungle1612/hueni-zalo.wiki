@@ -1,5 +1,7 @@
 # Automatic messages · Tin nhắn tự động
 
+<img src="https://raw.githubusercontent.com/wiki/trungle1612/hueni-zalo/images/messages.png" alt="Messages screen" width="300">
+
 | | |
 |---|---|
 | Route | `/messages` |

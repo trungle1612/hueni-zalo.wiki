@@ -1,5 +1,7 @@
 # Group booking · Đặt phòng theo đoàn
 
+<img src="https://raw.githubusercontent.com/wiki/trungle1612/hueni-zalo/images/group-booking.png" alt="Group-Booking screen" width="300">
+
 | | |
 |---|---|
 | Routes | `/groups/new` (create), `/groups/:id` (view) |

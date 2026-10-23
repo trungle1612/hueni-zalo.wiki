@@ -1,5 +1,7 @@
 # Shift handover · Giao ca
 
+<img src="https://raw.githubusercontent.com/wiki/trungle1612/hueni-zalo/images/shift.png" alt="Shift screen" width="300">
+
 | | |
 |---|---|
 | Route | `/shift` |

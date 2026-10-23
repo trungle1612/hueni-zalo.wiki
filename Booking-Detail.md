@@ -1,5 +1,7 @@
 # Booking detail · Chi tiết đặt phòng
 
+<img src="https://raw.githubusercontent.com/wiki/trungle1612/hueni-zalo/images/booking-detail.png" alt="Booking-Detail screen" width="300">
+
 | | |
 |---|---|
 | Route | `/bookings/:id` |

@@ -1,5 +1,7 @@
 # Guest profile · Hồ sơ khách
 
+<img src="https://raw.githubusercontent.com/wiki/trungle1612/hueni-zalo/images/guest-profile.png" alt="Guest-Profile screen" width="300">
+
 | | |
 |---|---|
 | Routes | `/guests` (list), `/guests/:id` (profile of the guest of booking `:id`) |

@@ -1,5 +1,7 @@
 # Rates · Loại phòng và giá
 
+<img src="https://raw.githubusercontent.com/wiki/trungle1612/hueni-zalo/images/rates.png" alt="Rates screen" width="300">
+
 | | |
 |---|---|
 | Route | `/rates` |

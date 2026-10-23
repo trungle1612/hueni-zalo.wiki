@@ -1,5 +1,7 @@
 # Report · Báo cáo
 
+<img src="https://raw.githubusercontent.com/wiki/trungle1612/hueni-zalo/images/report.png" alt="Report screen" width="300">
+
 | | |
 |---|---|
 | Route | `/report` (tab **Báo cáo**) |

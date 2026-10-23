@@ -1,5 +1,7 @@
 # Registration · Khai báo lưu trú
 
+<img src="https://raw.githubusercontent.com/wiki/trungle1612/hueni-zalo/images/registration.png" alt="Registration screen" width="300">
+
 | | |
 |---|---|
 | Route | `/registration` (also from [[Today]] task and [[More]]) |

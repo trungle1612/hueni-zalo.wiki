@@ -1,5 +1,7 @@
 # More · Thêm
 
+<img src="https://raw.githubusercontent.com/wiki/trungle1612/hueni-zalo/images/more.png" alt="More screen" width="300">
+
 | | |
 |---|---|
 | Route | `/more` (tab **Thêm**) |

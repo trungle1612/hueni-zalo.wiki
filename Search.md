@@ -1,5 +1,7 @@
 # Search · Tìm đặt phòng
 
+<img src="https://raw.githubusercontent.com/wiki/trungle1612/hueni-zalo/images/search.png" alt="Search screen" width="300">
+
 | | |
 |---|---|
 | Route | `/search` |

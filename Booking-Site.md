@@ -1,5 +1,7 @@
 # Direct booking page · Trang đặt phòng riêng
 
+<img src="https://raw.githubusercontent.com/wiki/trungle1612/hueni-zalo/images/booking-site.png" alt="Booking-Site screen" width="300">
+
 | | |
 |---|---|
 | Route | `/booking-site` |

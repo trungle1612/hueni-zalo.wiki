@@ -1,5 +1,7 @@
 # Booking form · Đặt phòng mới / Sửa đặt phòng
 
+<img src="https://raw.githubusercontent.com/wiki/trungle1612/hueni-zalo/images/booking-form.png" alt="Booking-Form screen" width="300">
+
 | | |
 |---|---|
 | Routes | `/bookings/new`, `/bookings/:id/edit` |

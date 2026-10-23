@@ -1,5 +1,7 @@
 # Housekeeping · Buồng phòng
 
+<img src="https://raw.githubusercontent.com/wiki/trungle1612/hueni-zalo/images/housekeeping.png" alt="Housekeeping screen" width="300">
+
 | | |
 |---|---|
 | Route | `/housekeeping` |
