@@ -62,5 +62,7 @@ Shared patterns (loading, empty, error, permission, Hoàn tác): [[States]].
 - Late arrivals after midnight count for the previous day until 06:00.
 - Manual bookings cannot overlap; OTA bookings that overlap are shown as conflicts, never rejected.
 - Cancelled and OTA-removed bookings stay as history.
-- A price change applies to new bookings; upcoming bookings keep their quoted price.
+- A price change applies to new bookings; upcoming bookings keep their quoted price (`bookings.price` / `weekend_price`, hueni-api #120). A room move keeps the quote.
+- Friday and Saturday nights use the room's weekend price (T6–T7); blank = weekday price. Seasons, surcharges and long-stay discounts are not priced by hueni-api yet.
+- Revenue = each night at its booking's quoted price; bookings made while the room had no price follow the room's current price.
 - Guest data stays in the app: never in URLs or share links. ID numbers are masked; viewing the full number is logged.
