@@ -63,6 +63,7 @@ Shared patterns (loading, empty, error, permission, Hoàn tác): [[States]].
 - Manual bookings cannot overlap; OTA bookings that overlap are shown as conflicts, never rejected.
 - No Giữ chỗ: a booking is confirmed or cancelled (hueni-api #127); whether money came in is *Đã cọc* / *Chưa cọc*. A cancelled booking can be restored (Khôi phục) if its nights are still free.
 - Cancelled and OTA-removed bookings stay as history.
+- Bảo trì blocks a room from today through its expected end date (hueni-api #121); afterwards the room needs cleaning.
 - A price change applies to new bookings; upcoming bookings keep their quoted price (`bookings.price` / `weekend_price`, hueni-api #120). A room move keeps the quote.
 - Friday and Saturday nights use the room's weekend price (T6–T7); blank = weekday price. Seasons, surcharges and long-stay discounts are not priced by hueni-api yet.
 - Revenue = each night at its booking's quoted price; bookings made while the room had no price follow the room's current price.
