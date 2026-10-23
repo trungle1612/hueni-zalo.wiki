@@ -1,0 +1,25 @@
+# More · Thêm
+
+| | |
+|---|---|
+| Route | `/more` (tab **Thêm**) |
+| Who | Owner and staff (setup group hidden from staff) |
+| Source | `src/pages/pms/more.tsx` |
+| Design | `More.dc.html` |
+
+Menu of the extended modules. Homestay switcher in the header (when you have more than one).
+
+| Group | Item | Screen |
+|---|---|---|
+| Vận hành hằng ngày | Khai báo lưu trú (badge: N chưa gửi) | [[Registration]] |
+| | Giao ca | [[Shift]] |
+| | Buồng phòng (N phòng cần dọn) | [[Housekeeping]] |
+| Khách và bán phòng | Hồ sơ khách | [[Guest-Profile]] |
+| | Đặt phòng theo đoàn | [[Group-Booking]] |
+| | Kênh bán phòng (badge: N kênh lỗi) | [[Channels]] |
+| | Trang đặt phòng trực tiếp · owner | [[Booking-Site]] |
+| | Tin nhắn tự động · owner | [[Messages]] |
+| Thiết lập · chủ cơ sở | Loại phòng và giá | [[Rates]] |
+| | Thêm phòng | [[Room-Form]] |
+| | Nhân viên và nhật ký | [[Staff-and-Audit]] |
+| Tài khoản | Name, role, homestay · **Đăng xuất** → [[Login]] | |

@@ -1,0 +1,17 @@
+# Room form · Thêm và sửa phòng
+
+| | |
+|---|---|
+| Routes | `/rooms/new`, `/rooms/:id/edit` |
+| Who | Owner only (staff see a permission screen) |
+| Source | `src/pages/pms/room-form.tsx`, `saveRoom` / `deleteRoom` in `pms.store.ts` |
+| Design | `RoomForm.dc.html` |
+
+## Fields
+Số phòng · Tầng (existing or new) · Loại phòng · Số khách tối đa (stepper) · Giá mỗi đêm · Giá T6–T7 (*Như thường* when empty) · Tiện nghi (checkboxes) · Nhận đặt phòng mới (switch) · Ghi chú nội bộ.
+
+## Rules
+- Room number required and unique in the homestay; price > 0.
+- **Changing a price** applies to new bookings only: upcoming bookings keep the price they were quoted (a notice says how many).
+- **Xoá phòng** is blocked while the room has upcoming bookings; otherwise confirm sheet + Hoàn tác.
+- Leaving with unsaved changes asks to discard.

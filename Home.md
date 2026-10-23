@@ -1,1 +1,66 @@
-Welcome to the hueni-zalo wiki!
+# hueni-zalo
+
+Zalo Mini App for running a homestay's day: rooms, bookings, check-in/out, cleaning, money. Front-end for hueni-api; the mini PMS behind hueni.me's *Phòng trống*.
+
+- Stack: Zalo Mini App (zmp-sdk, zmp-ui), React 18, Vite, TypeScript, zustand, SCSS.
+- All UI copy in Vietnamese. Sign-in with Zalo only (no password).
+- **Status: runs on in-memory mock data** (`src/modules/pms/*.store.ts`). hueni-api has no JSON endpoints for these screens yet.
+- Design: *Simple PMS* canvas (23 artboards) + *Simple PMS* design system. Styles in `src/modules/pms/pms.scss`.
+
+## Roles
+| Role | Can |
+|---|---|
+| Owner (`manage`) | Everything, incl. prices, report, setup, Hoàn tác of check-in/out |
+| Staff (`operate`) | Daily operations; owner-only screens show a permission message |
+
+## Navigation
+Tab bar: **Hôm nay · Lịch · Phòng · Báo cáo · Thêm**. The homestay switcher sits in the header when a user has more than one.
+
+## Screens
+
+### Core
+| Screen | Route | Who |
+|---|---|---|
+| [[Login]] | `/login` | all |
+| [[Today]] · Hôm nay | `/` | all |
+| [[Calendar]] · Lịch phòng | `/calendar` | all |
+| [[Rooms]] · Phòng | `/rooms` | all |
+| [[Room-Form]] · Thêm/sửa phòng | `/rooms/new`, `/rooms/:id/edit` | owner |
+| [[Booking-Detail]] · Chi tiết đặt phòng | `/bookings/:id` | all |
+| [[Booking-Form]] · Đặt phòng mới / Sửa | `/bookings/new`, `/bookings/:id/edit` | all |
+| [[Search]] · Tìm đặt phòng | `/search` | all |
+| [[Report]] · Báo cáo | `/report` | owner |
+| [[More]] · Thêm | `/more` | all |
+
+### Daily operations
+| Screen | Route | Who |
+|---|---|---|
+| [[Registration]] · Khai báo lưu trú | `/registration` | all |
+| [[Shift]] · Giao ca | `/shift` | all |
+| [[Housekeeping]] · Buồng phòng | `/housekeeping` | all |
+
+### Guests and sales
+| Screen | Route | Who |
+|---|---|---|
+| [[Guest-Profile]] · Hồ sơ khách | `/guests`, `/guests/:id` | all |
+| [[Folio]] · Phiếu tính tiền | `/bookings/:id/folio` | all |
+| [[Group-Booking]] · Đặt phòng theo đoàn | `/groups/new`, `/groups/:id` | all |
+| [[Channels]] · Kênh bán phòng | `/channels` | all (edit: owner) |
+| [[Booking-Site]] · Trang đặt phòng riêng | `/booking-site` | owner |
+| [[Messages]] · Tin nhắn tự động | `/messages` | owner |
+
+### Setup
+| Screen | Route | Who |
+|---|---|---|
+| [[Rates]] · Loại phòng và giá | `/rates` | owner |
+| [[Staff-and-Audit]] · Nhân viên và nhật ký | `/staff` | owner |
+
+Shared patterns (loading, empty, error, permission, Hoàn tác): [[States]].
+
+## Domain rules (from hueni-api)
+- `end_date` is exclusive: the checkout day is free.
+- Late arrivals after midnight count for the previous day until 06:00.
+- Manual bookings cannot overlap; OTA bookings that overlap are shown as conflicts, never rejected.
+- Cancelled and OTA-removed bookings stay as history.
+- A price change applies to new bookings; upcoming bookings keep their quoted price.
+- Guest data stays in the app: never in URLs or share links. ID numbers are masked; viewing the full number is logged.
