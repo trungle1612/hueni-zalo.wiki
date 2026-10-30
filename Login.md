@@ -12,7 +12,10 @@
 Zalo identity only, no password. One button: **Đăng nhập bằng Zalo**.
 
 - Every other screen redirects here while signed out.
-- Sign-in is remembered on the device (`localStorage` key `pms.signedIn`).
-- Sign out from [[More]] → Tài khoản → Đăng xuất.
+- Sign-in is remembered on the device (`localStorage` key `pms.session`: hueni ApiToken, user, homestays with role and rights). `GET /me` on start refreshes homestays added or removed on the web.
+- Zalo account not known yet → **Dùng số điện thoại Zalo** links the account the owner created in the web admin (`phone_token`).
+- Still unknown → **Tôi là chủ cơ sở mới: đăng ký**: owner sign-up request, then *Đã gửi yêu cầu đăng ký* (edit while pending) or *Yêu cầu chưa được duyệt* (**Gửi lại**).
+- Staff without an account: the owner adds them in [[Staff-and-Audit]].
+- Sign out from [[More]] → Tài khoản → Đăng xuất. A token the server no longer accepts signs in again quietly once, else signs out.
 
-> Mock: sign-in waits 1.2 s and succeeds. Real flow: `zmp-sdk getAccessToken` → hueni-api maps to `users.zalo_id`.
+> API (hueni-api #174): `zmp-sdk getAccessToken` → `POST /api/v1/session` (`access_token`, `phone_token`) → ApiToken; sign-up `POST|PATCH /api/v1/registration` with `X-Registration-Token`. Mock (no `VITE_API_URL`): any tap signs in.

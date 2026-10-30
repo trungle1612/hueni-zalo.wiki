@@ -25,4 +25,4 @@ Footer: **Gửi khai báo cho N khách**. When every guest of a booking is confi
 - **Quét giấy tờ** (camera) or **Nhập tay**: name, date of birth, nationality, ID number; passport adds visa and entry date.
 - Lists only ever show the last 4 digits. Document photos are not kept after reading.
 
-> Mock: scanning fills sample data; sending confirms after 2.5 s. The real submission channel is set by the Bộ Công an guidance.
+> Mock only (#29), hidden in production builds: scanning fills sample data; sending confirms after 2.5 s. The real submission channel is set by the Bộ Công an guidance.

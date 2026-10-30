@@ -4,14 +4,16 @@ Zalo Mini App for running a homestay's day: rooms, bookings, check-in/out, clean
 
 - Stack: Zalo Mini App (zmp-sdk, zmp-ui), React 18, Vite, TypeScript, zustand, SCSS.
 - All UI copy in Vietnamese. Sign-in with Zalo only (no password).
-- **Status: runs on in-memory mock data** (`src/modules/pms/*.store.ts`). hueni-api has no JSON endpoints for these screens yet.
+- **Status: connected to hueni-api `/api/v1`** (`src/modules/pms/api.ts`, `remote.ts`), except [[Registration]] (#29), [[Messages]] (#31) and the folio's Chứng từ (#30, #31). Those are listed in `MOCK_ONLY` (`src/modules/pms/live.ts`): hidden in production builds, shown in `vite dev`.
+- `vite dev` without `VITE_API_URL` runs every screen on in-memory mock data (`src/modules/pms/*.store.ts`).
+- The server owns the rules: the app shows its Vietnamese `message` as-is when it refuses.
 - Design: *Simple PMS* canvas (23 artboards) + *Simple PMS* design system. Styles in `src/modules/pms/pms.scss`.
 
 ## Roles
 | Role | Can |
 |---|---|
 | Owner (`manage`) | Everything, incl. prices, report, setup, Hoàn tác of check-in/out |
-| Staff (`operate`) | Daily operations; owner-only screens show a permission message |
+| Staff (`operate`) | Daily operations; owner-only screens show a permission message. Extra rights per person (set in [[Staff-and-Audit]]): **Giảm giá** (up to 10%), **Hoàn tiền** without approval, **Xem báo cáo** |
 
 ## Navigation
 Tab bar: **Hôm nay · Lịch · Phòng · Báo cáo · Thêm**. The homestay switcher sits in the header when a user has more than one.

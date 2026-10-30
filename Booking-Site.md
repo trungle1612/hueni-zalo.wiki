@@ -12,8 +12,10 @@
 The homestay's own booking page: guests pick dates and rooms and pay a deposit — no commission.
 
 - Switch **Đang nhận đặt phòng online / Tạm ngưng**.
-- **Phòng hiển thị**: room types shown, price and rooms left. At least one must be on.
-- **Cọc và giữ phòng**: deposit % (or none: pay at check-in), hold time. Unpaid holds reopen automatically and the guest is told.
+- **Phòng hiển thị**: by Loại phòng; rooms without one are not offered (link to [[Rooms]]).
+- **Cọc và giữ phòng**: deposit % (or none: pay at check-in), hold time (off without a deposit), last booking time of the day. Unpaid holds are cancelled automatically.
+- A deposit needs the homestay's bank account: the server refuses otherwise and the screen shows its sentence.
+- Online bookings show *Giữ chờ cọc đến HH:mm* on [[Today]] and [[Booking-Detail]].
 - **Xem trước trên điện thoại khách**: live preview.
 - **Lưu thay đổi**.
 

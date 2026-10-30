@@ -12,7 +12,7 @@
 Every room's state today, grouped by floor.
 
 - Search by room name; filter **Tất cả / Có khách / Cần dọn / Sẵn sàng / Bảo trì**.
-- Each row: state line (*Cần dọn ·* prefix when dirty), **Đã dọn** button on dirty rooms.
+- Each row: state line (*Cần dọn ·* prefix when dirty), **Đã dọn** button on dirty rooms (cleaning jobs: [[Housekeeping]]).
 - Header **+ Thêm phòng** (owner) → [[Room-Form]].
 - Row **Kênh OTA** → [[Channels]].
 

@@ -9,7 +9,7 @@
 | Source | `src/pages/pms/more.tsx` |
 | Design | `More.dc.html` |
 
-Menu of the extended modules. Homestay switcher in the header (when you have more than one).
+Menu of the extended modules. Homestay switcher in the header (when you have more than one). Production builds drop entries still on mock data (Khai báo lưu trú, Tin nhắn tự động) and groups left empty.
 
 | Group | Item | Screen |
 |---|---|---|

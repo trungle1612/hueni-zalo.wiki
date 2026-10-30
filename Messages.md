@@ -19,4 +19,4 @@ Template sheet: edit text, preview filled from a real booking, *Gửi SMS nếu 
 ## Đã gửi
 Send log; filter **Tất cả · Lỗi · Qua SMS**. Failed sends explain why (e.g. invalid phone → fix in [[Guest-Profile]]).
 
-> Mock: nothing is actually sent.
+> Mock only (#31), hidden in production builds: nothing is actually sent.

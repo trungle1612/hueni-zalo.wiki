@@ -13,9 +13,8 @@ The bill of one booking. Totals feed every screen (`totalOf` / `dueOf` = room + 
 
 ## Khoản tính tiền
 - **Tiền phòng** (nights × price).
-- Services, removable: catalog Nước suối 15.000đ/chai · Giặt ủi 30.000đ/kg · Thuê xe máy 150.000đ/ngày · Nhận phòng sớm 100.000đ · Trả phòng muộn 150.000đ. **+ Thêm dịch vụ** with quantity steppers.
-- **Giảm giá**: by % or amount, with reason; cannot exceed room total; staff capped at 10%. Logged with the person's name.
-- Every change has Hoàn tác.
+- Services, removable, from the homestay's catalog (`/places/:id/services`, set by the owner on the web admin). **+ Thêm dịch vụ** with quantity steppers.
+- **Giảm giá**: by % or amount, with reason; cannot exceed room total; staff need the discount right and are capped at 10%. Logged with the person's name.
 
 ## Đã thanh toán
 Deposits, payments, refunds. Footer **Thu X** → method + amount; *Đã thu đủ* when settled.
@@ -26,4 +25,4 @@ Deposits, payments, refunds. Footer **Thu X** → method + amount; *Đã thu đ�
 
 OTA bookings: read-only (room total, paid on the OTA).
 
-> Mock: e-invoice provider and receipt sending are simulated.
+> Chứng từ is mock only (#30, #31): hidden in production builds.
