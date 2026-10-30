@@ -25,4 +25,4 @@ Prices apply to **new bookings**; existing bookings keep the price they were quo
 - Ở dài ngày switch (applied automatically when creating a booking).
 - Chính sách huỷ: Linh hoạt · Vừa phải · Nghiêm.
 
-> Mock: seasons affect the preview only. Bookings will price seasons once hueni-api does.
+> API (hueni-api #163): `GET|POST places/:id/seasons`, `PATCH|DELETE seasons/:id`, `GET|POST places/:id/surcharges`, `PATCH|DELETE surcharges/:id`, `PATCH places/:id/rules` (`long_stay`, `cancel_policy`). Bookings price seasons and Ở dài ngày server-side (see [[Home]] domain rules); the policy and surcharges are display only.

@@ -65,6 +65,6 @@ Shared patterns (loading, empty, error, permission, Hoàn tác): [[States]].
 - Cancelled and OTA-removed bookings stay as history.
 - Bảo trì blocks a room from today through its expected end date (hueni-api #121); afterwards the room needs cleaning.
 - A price change applies to new bookings; upcoming bookings keep their quoted price (`bookings.price` / `weekend_price`, hueni-api #120). A room move keeps the quote.
-- Friday and Saturday nights use the room's weekend price (T6–T7); blank = weekday price. Seasons, surcharges and long-stay discounts are not priced by hueni-api yet.
+- Friday and Saturday nights use the room's weekend price (T6–T7); blank = weekday price. Seasons (hueni-api #163): + the season's % on its nights, the higher % when seasons overlap; each night keeps the % it was booked at, so editing a season never reprices existing bookings. Ở dài ngày: 7+ nights take 10% off when the homestay had it on at booking time. Night price = quote × (1 + season %) × (1 − 10%), rounded to 1.000 ₫. Phụ thu theo khách and Chính sách huỷ are display only (never billed, never change refunds).
 - Revenue = each night at its booking's quoted price; bookings made while the room had no price follow the room's current price.
 - Guest data stays in the app: never in URLs or share links. ID numbers are masked; viewing the full number is logged.
