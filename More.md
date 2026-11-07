@@ -24,4 +24,4 @@ Menu of the extended modules. Homestay switcher in the header (when you have mor
 | Thiết lập · chủ cơ sở | Loại phòng và giá | [[Rates]] |
 | | Thêm phòng | [[Room-Form]] |
 | | Nhân viên và nhật ký | [[Staff-and-Audit]] |
-| Tài khoản | Name, role, homestay · **Đăng xuất** → [[Login]] | |
+| Tài khoản | Name, role, homestay · **Đăng xuất** → [[Login]] · **Xoá tài khoản**: confirm sheet saying what goes (name, phone, Zalo link, memberships) and what the homestay keeps (bookings, payments, Hoạt động as "Người dùng đã xoá"); owners are told a last owner's bookings, payments and guests go too. `DELETE /api/v1/me` (hueni-api #192), then signed out → [[Login]] | |
