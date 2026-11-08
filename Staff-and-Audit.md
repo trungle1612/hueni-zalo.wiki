@@ -18,10 +18,11 @@
   - Hoàn tiền không cần duyệt (without it: send a request for the owner to approve)
   - Xem báo cáo doanh thu
 - **Khoá tài khoản** / Mở khoá, **Tạo link đăng nhập mới**, **Xoá khỏi** the homestay.
-- **+ Mời nhân viên**: name, phone, role → a one-time login link shown once with **Gửi qua Zalo** / **Sao chép link** (never logged). Staff sign in with Zalo, no password.
+- **+ Mời nhân viên**: creates a **mã mời** (staff, one use, 7 days) shown large with **Gửi qua Zalo** (share sheet, text) / **Sao chép mã**. The staff member enters it on Login → Liên kết tài khoản. Never in a URL or log (hueni-zalo #69).
+- **Mã mời chưa dùng**: codes still usable, with uses left and expiry; tap to share again, **Thu hồi** to revoke. Owner codes are admin-only.
 - Account limit, phone format and duplicates are checked by the server.
 
 ## Nhật ký
 - The homestay's activity (`GET /places/:id/activity`), newest first, **Xem cũ hơn** for more.
 
-> API (hueni-api #168): `GET|POST /places/:id/memberships`, `PATCH|DELETE /memberships/:id`, refund requests `POST /bookings/:id/refund_requests` and approve / reject. Rights travel with each homestay in the session (`permissions`); the app only hides, the server enforces.
+> API (hueni-api #168, #211): `GET /places/:id/memberships`, `PATCH|DELETE /memberships/:id`, `GET|POST /places/:id/invites`, `DELETE /invites/:id`, refund requests `POST /bookings/:id/refund_requests` and approve / reject. Rights travel with each homestay in the session (`permissions`); the app only hides, the server enforces.
